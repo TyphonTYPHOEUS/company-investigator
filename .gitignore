@@ -1,0 +1,18 @@
+# Keep investigation outputs and working copies outside source control.
+.取证工作/
+*公开资料/
+output/
+outputs/
+dist/
+*.zip
+*.jsonl
+*.part
+*.log
+.env
+.env.*
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
